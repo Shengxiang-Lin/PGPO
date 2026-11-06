@@ -49,7 +49,6 @@ The official EMNLP 2026 version is available in the ACL Anthology:
 
 - **ACL Anthology:** [2026.emnlp-main.480](https://aclanthology.org/2026.emnlp-main.480/)
 - **PDF:** [2026.emnlp-main.480.pdf](https://aclanthology.org/2026.emnlp-main.480.pdf)
-- **OpenReview:** [hsbnfmIbo4](https://openreview.net/forum?id=hsbnfmIbo4)
 - **EMNLP 2026 Proceedings:** [ACL Anthology event page](https://aclanthology.org/events/emnlp-2026/)
 
 
