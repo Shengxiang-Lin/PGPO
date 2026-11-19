@@ -31,6 +31,7 @@ The repository provides the complete pipeline for data preparation, semantic gra
 
 ## 📰 News
 
+- **[2026.11]** Our paper PGPO is now on [Hugging Face Daily Papers](https://huggingface.co/papers/2611.23236)!
 - **[2026.10]** PGPO is now officially available in the [ACL Anthology](https://aclanthology.org/2026.emnlp-main.480/) as an EMNLP 2026 Main Conference paper.
 - **[2026.08]** PGPO is accepted to EMNLP 2026 Main Conference.
 - **[2026.06]** The PGPO implementation and evaluation pipeline are publicly available.
